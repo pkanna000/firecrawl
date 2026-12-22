@@ -98,7 +98,7 @@
     "ajv-formats": "^3.0.1",
     "amqplib": "^0.10.9",
     "async-mutex": "^0.5.0",
-    "axios": "^1.13.5",
+    "axios": "^1.20.0",
     "body-parser": "^1.20.3",
     "bullmq": "^5.56.7",
     "cacheable-lookup": "^6.1.0",
@@ -142,9 +142,9 @@
     "undici": "^7.18.2",
     "uuid": "^13.0.0",
     "winston": "^3.14.2",
-    "ws": "^8.18.0",
+    "ws": "^8.23.0",
     "xml2js": "^0.6.2",
-    "zod": "4.1.12"
+    "zod": "4.6.6"
   },
   "nodemonConfig": {
     "ignore": [
